@@ -1,10 +1,9 @@
 ﻿{
-    "date":  "2026-11-20",
-    "startEquity":  8453.64,
+    "date":  "2026-12-03",
+    "startEquity":  8413.58,
     "tradedSymbols":  [
-                          "NVDA",
-                          "GOOGL",
+                          "AAPL",
                           "AMZN"
                       ],
-    "tradeCount":  3
+    "tradeCount":  2
 }

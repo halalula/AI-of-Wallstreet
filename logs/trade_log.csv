@@ -1424,3 +1424,8 @@
 2026-11-20T20:56:33.6914413Z,paper,NVDA,22,42,True,24.0,sell,11,e6a496d8-08de-4164-b7d3-0152d6095de0,"submitted (paper)"
 2026-11-20T20:56:33.8604243Z,paper,GOOGL,30,50,False,38.0,sell,7,4cdd514a-3aa2-4b8e-9d73-c16aa8b98786,"submitted (paper)"
 2026-11-20T20:56:34.0431115Z,paper,AMZN,41,50,True,44.6,sell,8,b6e88aac-d5be-4a0d-bb1b-132ecedf305a,"submitted (paper)"
+2026-12-03T15:39:48.1121567Z,paper,AAPL,54,49,True,41.6,sell,3,f8e50385-0b9e-4399-95e4-f53b63f4b033,"submitted (paper)"
+2026-12-03T15:39:48.1202364Z,paper,MSFT,49,55,False,51.4,hold,0,,""
+2026-12-03T15:39:48.1202364Z,paper,NVDA,27,58,True,39.4,hold,0,,""
+2026-12-03T15:39:48.1214733Z,paper,GOOGL,28,50,False,36.8,hold,0,,""
+2026-12-03T15:39:48.2744042Z,paper,AMZN,56,55,False,55.6,buy,7,6b513277-88aa-4b94-b09e-e52b375001ef,"submitted (paper)"
