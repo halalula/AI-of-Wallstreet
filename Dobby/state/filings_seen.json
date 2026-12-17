@@ -271,5 +271,12 @@
         "filed":  "2026-11-29",
         "trades":  3,
         "note":  ""
+    },
+    {
+        "docId":  "20038015",
+        "politician":  "David Taylor",
+        "filed":  "2026-12-10",
+        "trades":  4,
+        "note":  ""
     }
 ]
