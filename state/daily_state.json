@@ -1,9 +1,8 @@
 ﻿{
-    "date":  "2026-12-03",
-    "startEquity":  8413.58,
+    "date":  "2026-12-17",
+    "startEquity":  8326.09,
     "tradedSymbols":  [
-                          "AAPL",
-                          "AMZN"
+                          "AAPL"
                       ],
-    "tradeCount":  2
+    "tradeCount":  1
 }
