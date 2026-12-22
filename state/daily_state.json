@@ -1,8 +1,8 @@
 ﻿{
-    "date":  "2026-12-18",
-    "startEquity":  8430.22,
+    "date":  "2026-12-22",
+    "startEquity":  8500.56,
     "tradedSymbols":  [
-                          "MSFT"
+
                       ],
-    "tradeCount":  1
+    "tradeCount":  0
 }
