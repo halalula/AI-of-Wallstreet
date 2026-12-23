@@ -273,17 +273,17 @@
         "note":  ""
     },
     {
-        "docId":  "20038015",
-        "politician":  "David Taylor",
-        "filed":  "2026-12-10",
-        "trades":  4,
-        "note":  ""
-    },
-    {
         "docId":  "20037985",
         "politician":  "Jared Moskowitz",
         "filed":  "2026-12-21",
         "trades":  37,
+        "note":  ""
+    },
+    {
+        "docId":  "20038015",
+        "politician":  "David Taylor",
+        "filed":  "2026-12-10",
+        "trades":  4,
         "note":  ""
     }
 ]
