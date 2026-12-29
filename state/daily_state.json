@@ -1,8 +1,8 @@
 ﻿{
-    "date":  "2026-12-23",
-    "startEquity":  8506.07,
+    "date":  "2026-12-29",
+    "startEquity":  8519.63,
     "tradedSymbols":  [
-
+                          "GOOGL"
                       ],
-    "tradeCount":  0
+    "tradeCount":  1
 }
